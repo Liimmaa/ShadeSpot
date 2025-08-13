@@ -745,10 +745,10 @@ SOFTWARE.
 
 ### **Getting Help**
 
-- 📧 **Email**: support@shadespot.app
-- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/ShadeSpot/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/ShadeSpot/discussions)
-- 📖 **Wiki**: [Project Wiki](https://github.com/yourusername/ShadeSpot/wiki)
+- 📧 **Email**: limammegwa@gmail.com
+- 🐛 **Issues**: [GitHub Issues](https://github.com/liimmaa/ShadeSpot/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/liimmaa/ShadeSpot/discussions)
+- 📖 **Wiki**: [Project Wiki](https://github.com/liimmaa/ShadeSpot/wiki)
 
 ### **Contact Information**
 
